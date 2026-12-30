@@ -1,0 +1,39 @@
+{
+  "capital_depart": 10000,
+  "indice_reference": "SPY",
+  "univers": {
+    "SPY": "indice US", "QQQ": "tech", "IWM": "indice US", "EFA": "international", "EEM": "international",
+    "GLD": "or", "TLT": "obligations", "IEF": "obligations", "XLE": "energie", "XLV": "sante",
+    "XLF": "finance", "XLU": "services publics", "XLP": "consommation",
+    "AAPL": "tech", "MSFT": "tech", "NVDA": "tech", "GOOGL": "tech", "AMZN": "consommation",
+    "JPM": "finance", "V": "finance", "LLY": "sante", "JNJ": "sante", "COST": "consommation",
+    "XOM": "energie", "CAT": "industrie", "BTC-USD": "crypto", "ETH-USD": "crypto"
+  },
+  "etf": ["SPY", "QQQ", "IWM", "EFA", "EEM", "GLD", "TLT", "IEF", "XLE", "XLV", "XLF", "XLU", "XLP"],
+  "crypto": {"BTC-USD": "BTCUSDT", "ETH-USD": "ETHUSDT"},
+  "defensifs": ["GLD", "TLT", "IEF"],
+  "strategie": {
+    "moyenne_tendance": 100,
+    "moyenne_regime": 200,
+    "momentum_jours": [63, 126],
+    "atr_jours": 20,
+    "stop_atr": 3.0,
+    "positions_max": 6,
+    "rang_sortie": 10,
+    "max_par_groupe": 2,
+    "achats_max_par_passage": 3,
+    "pause_apres_vente_jours": 5
+  },
+  "risque": {
+    "risque_par_trade": 0.01,
+    "poids_max": 0.18,
+    "poids_max_crypto": 0.05,
+    "reserve_cash": 0.02,
+    "ordre_min": 0.01,
+    "perte_jour_max": 0.03,
+    "perte_totale_max": 0.15,
+    "ecart_prix_max": 0.08,
+    "prix_suspect": 0.30
+  },
+  "frais": {"standard": 0.0005, "crypto": 0.0015}
+}
