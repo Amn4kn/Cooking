@@ -17,7 +17,7 @@
     "moyenne_regime": 200,
     "momentum_jours": [63, 126],
     "atr_jours": 20,
-    "stop_atr": 3.0,
+    "stop_atr": 5.0,
     "positions_max": 6,
     "rang_sortie": 10,
     "max_par_groupe": 2,

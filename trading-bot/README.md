@@ -40,3 +40,13 @@ python3 -m unittest                   # tests
 - Rien ne garantit un gain. Un bon résultat passé ou simulé peut devenir une perte.
 - Les stops ne sont vérifiés qu'à chaque passage : le prix peut tomber plus bas entre deux.
 - La simulation compte des frais estimés, mais ni les impôts ni le change euro/dollar.
+
+## Résultat du test sur le passé (octobre 2017 à décembre 2026, frais compris)
+
+| | Par an | Pire baisse |
+|---|---|---|
+| Bot, ETF seuls (test le plus honnête) | +3,4 % | -18,0 % |
+| Bot, ETF + actions (flatté : actions choisies en connaissant leur parcours) | +8,8 % | -12,2 % |
+| Indice SPY acheté une fois et gardé | +14,0 % | -33,7 % |
+
+Le bot limite les baisses mais rapporte moins que l'indice. Six réglages ont été essayés, aucun ne fait mieux.
