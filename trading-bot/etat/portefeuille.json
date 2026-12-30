@@ -1,0 +1,18 @@
+{
+ "cash": 10000.0,
+ "positions": {},
+ "sommet": 10000.0,
+ "arret": null,
+ "pauses": {},
+ "jour": {
+  "date": "2026-12-30",
+  "valeur": 10000.0
+ },
+ "reference": {
+  "qte": 13.574046423238766,
+  "maj": "2026-12-30",
+  "valeur": 10000
+ },
+ "trades": [],
+ "debut": "2026-12-30"
+}
