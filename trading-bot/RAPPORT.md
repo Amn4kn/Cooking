@@ -1,12 +1,12 @@
 # Rapport du bot (argent fictif)
 
-**2026-12-31 11:48 à New York** · ordres simulés exécutés
+**2026-12-31 13:48 à New York** · ordres simulés exécutés
 
 | | |
 |---|---|
 | Valeur du portefeuille | **10,000.00 $** (+0.00% depuis le départ) |
 | Cash | 10,000.00 $ |
-| Même somme placée sur SPY | 9,794.49 $ (-2.06%) |
+| Même somme placée sur SPY | 9,782.14 $ (-2.18%) |
 | Baisse depuis le sommet | 0.00% (arrêt à -15%) |
 | Marché global | baissier ou inconnu |
 
